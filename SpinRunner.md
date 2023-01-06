@@ -1,0 +1,1 @@
+Creates a spinning cursor while another program is working.
