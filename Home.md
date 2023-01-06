@@ -27,11 +27,11 @@ The scripts will, over time, provide added benefits to Fedora users, and are lis
 <div id="new-additions-1">
 <b><u>New Additions 11/11/2022</u></b><br>
 <ul>
-<li> [WIP] [KISSTool](https://github.com/tcsresearch/tcs-scripts/wiki/KISSTool):           Kernel Indepth Static Sanity (KISS) Checker Tool.   </li>
-<li> [WIP] [SpinRunner](https://github.com/tcsresearch/tcs-scripts/wiki/SpinRunner):         Creates a spinning cursor while anopther program is working.   </li>
-<li> [WIP] [BuildRoot-Utility](https://github.com/tcsresearch/tcs-scripts/wiki/BuildRoot-Utility):  A utility to check buildroot size and clean it.      </li>
-<li> [WIP] [BLING](https://github.com/tcsresearch/tcs-scripts/wiki/BLING):              BASH Library Implementation - Next Gen (BLING).  A collection of useful functions for BASH.          </li>
-<li> [WIP] [BackupWebRoot](https://github.com/tcsresearch/tcs-scripts/wiki/BackupWebRoot):      A new script to assist in the development of TarMonster ( a forthcoming tar/Gzip/Bzip/Xz utility).   </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/KISSTool"> KISSTool </a>:           Kernel Indepth Static Sanity (KISS) Checker Tool.   </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/SpinRunner"> SpinRunner </a>:         Creates a spinning cursor while anopther program is working.   </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/BuildRoot-Utility"> BuildRoot-Utility </a>:  A utility to check buildroot size and clean it.      </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/BLING"> BLING </a>:              BASH Library Implementation - Next Gen (BLING).  A collection of useful functions for BASH.          </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/BackupWebRoot"> BackupWebRoot </a>:      A new script to assist in the development of TarMonster ( a forthcoming tar/Gzip/Bzip/Xz utility).   </li>
 </ul>
 </div>
 <hr>
