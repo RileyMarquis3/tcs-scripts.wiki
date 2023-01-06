@@ -14,13 +14,13 @@ The scripts will, over time, provide added benefits to Fedora users, and are lis
 <div id="initial-projects">
 <b><u>Initial Projects</u></b><br>
 <ul>
-<li> [WIP] [ColorEcho (Cecho)](https://github.com/tcsresearch/tcs-scripts/wiki/ColorEcho--(Cecho)):         Allows the BASH echo command to output in color quickly and easily. </li>
-<li> [WIP] [KConfigTool](https://github.com/tcsresearch/tcs-scripts/wiki/KConfigTool):               Get and save running kernel config.             </li>
-<li> [WIP] [RPMFusion-Installer](https://github.com/tcsresearch/tcs-scripts/wiki/RPMFusion-Installer):       Tools to install RPM Fusion.                    </li>
-<li> [WIP] [45Drives-setup](https://github.com/tcsresearch/tcs-scripts/wiki/45Drives-setup):            Install tools from 45Drives.                    </li>
-<li> [WIP] [FLIPTool](https://github.com/tcsresearch/tcs-scripts/wiki/FLIPTool):                  Find Largest Installed Packages (FLIP) Tool.    </li>
-<li> [WIP] [add-fcontext](https://github.com/tcsresearch/tcs-scripts/wiki/add-fcontext):              SeLinux context Utility.                        </li>
-<li> [WIP] [RootCheckr](https://github.com/tcsresearch/tcs-scripts/wiki/RootCheckr):                Checks for root.                                </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/ColorEcho--(Cecho)"> ColorEcho (Cecho) </a>:         Allows the BASH echo command to output in color quickly and easily. </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/KConfigTool"> KConfigTool</a>:               Get and save running kernel config.             </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/RPMFusion-Installer"> RPMFusion-Installer </a>:       Tools to install RPM Fusion.                    </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/45Drives-setup"> 45Drives-setup </a>:            Install tools from 45Drives.                    </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/FLIPTool"> FLIPTool </a>:                  Find Largest Installed Packages (FLIP) Tool.    </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/add-fcontext"> add-fcontext </a>:              SeLinux context Utility.                        </li>
+<li> [WIP] <a href="https://github.com/tcsresearch/tcs-scripts/wiki/RootCheckr"> RootCheckr </a>:                Checks for root.                                </li>
 <ul>
 </div>
 <hr>
