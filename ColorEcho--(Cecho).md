@@ -1,0 +1,1 @@
+Allows the BASH echo command to output in color quickly and easily.
