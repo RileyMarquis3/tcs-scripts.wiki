@@ -14,24 +14,24 @@ The scripts will, over time, provide added benefits to Fedora users, and are lis
 <div id="initial-projects">
 <b><u>Initial Projects</u></b><br>
 <ul>
-<li> [WIP] ColorEcho (cecho):         Allows the BASH echo command to output in color quickly and easily. </li>
-<li> [WIP] KConfigTool:               Get and save running kernel config.             </li>
-<li> [WIP] RPMFusion-Installer:       Tools to install RPM Fusion.                    </li>
-<li> [WIP] 45Drives-setup:            Install tools from 45Drives.                    </li>
-<li> [WIP] FLIPTool:                  Find Largest Installed Packages (FLIP) Tool.    </li>
-<li> [WIP] add-fcontext:              SeLinux context Utility.                        </li>
-<li> [WIP] RootCheckr:                Checks for root.                                </li>
+<li> [WIP] [ColorEcho (Cecho)](https://github.com/tcsresearch/tcs-scripts/wiki/ColorEcho--(Cecho)):         Allows the BASH echo command to output in color quickly and easily. </li>
+<li> [WIP] [KConfigTool](https://github.com/tcsresearch/tcs-scripts/wiki/KConfigTool):               Get and save running kernel config.             </li>
+<li> [WIP] [RPMFusion-Installer](https://github.com/tcsresearch/tcs-scripts/wiki/RPMFusion-Installer):       Tools to install RPM Fusion.                    </li>
+<li> [WIP] [45Drives-setup](https://github.com/tcsresearch/tcs-scripts/wiki/45Drives-setup):            Install tools from 45Drives.                    </li>
+<li> [WIP] [FLIPTool](https://github.com/tcsresearch/tcs-scripts/wiki/FLIPTool):                  Find Largest Installed Packages (FLIP) Tool.    </li>
+<li> [WIP] [add-fcontext](https://github.com/tcsresearch/tcs-scripts/wiki/add-fcontext):              SeLinux context Utility.                        </li>
+<li> [WIP] [RootCheckr](https://github.com/tcsresearch/tcs-scripts/wiki/RootCheckr):                Checks for root.                                </li>
 <ul>
 </div>
 <hr>
 <div id="new-additions-1">
 <b><u>New Additions 11/11/2022</u></b><br>
 <ul>
-<li> [WIP] KISSTool:           Kernel Indepth Static Sanity (KISS) Checker Tool.   </li>
-<li> [WIP] SpinRunner:         Creates a spinning cursor while anopther program is working.   </li>
-<li> [WIP] BuildRoot-Utility:  A utility to check buildroot size and clean it.      </li>
-<li> [WIP] BLING:              BASH Library Implementation - Next Gen (BLING).  A collection of useful functions for BASH.          </li>
-<li> [WIP] BackupWebRoot:      A new script to assist in the development of TarMonster ( a forthcoming tar/Gzip/Bzip/Xz utility).   </li>
+<li> [WIP] [KISSTool](https://github.com/tcsresearch/tcs-scripts/wiki/KISSTool):           Kernel Indepth Static Sanity (KISS) Checker Tool.   </li>
+<li> [WIP] [SpinRunner](https://github.com/tcsresearch/tcs-scripts/wiki/SpinRunner):         Creates a spinning cursor while anopther program is working.   </li>
+<li> [WIP] [BuildRoot-Utility](https://github.com/tcsresearch/tcs-scripts/wiki/BuildRoot-Utility):  A utility to check buildroot size and clean it.      </li>
+<li> [WIP] [BLING](https://github.com/tcsresearch/tcs-scripts/wiki/BLING):              BASH Library Implementation - Next Gen (BLING).  A collection of useful functions for BASH.          </li>
+<li> [WIP] [BackupWebRoot](https://github.com/tcsresearch/tcs-scripts/wiki/BackupWebRoot):      A new script to assist in the development of TarMonster ( a forthcoming tar/Gzip/Bzip/Xz utility).   </li>
 </ul>
 </div>
 <hr>
